@@ -1,5 +1,7 @@
 # Pre
-`npm install --save hexo-renderer-pug hexo-generator-feed hexo-generator-sitemap`
+```bash
+npm install --save hexo-renderer-pug hexo-generator-feed hexo-generator-sitemap
+```
 
 1. *sanitize.css* for normalize CSS
 
